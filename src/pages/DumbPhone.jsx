@@ -127,8 +127,10 @@ const DumbPhone = () => {
             How long this lasts
           </h2>
           <p className="text-lg leading-relaxed text-text-light">
-            Five days, unless I extend it — probably until my grandma on the
-            other side of the world, who lives in WeChat these days, really
+            It was meant to be five days. It has been almost two months now,
+            since I started on September 13, and I still haven&rsquo;t decided to
+            shift back to my smartphone. Probably until my grandma on the other
+            side of the world, who lives in WeChat these days, really
             can&rsquo;t stand my constant unavailability and delayed replies.
           </p>
         </section>
