@@ -2,6 +2,42 @@ import { ArrowLeft } from "lucide-react";
 import SocialOrbits from "@/components/SocialOrbits";
 import ThemeBubbles from "@/components/ThemeBubbles";
 
+// The experiment started on 13 September 2026 and has no end date yet, so the
+// page works out how long it has been running each time it renders.
+const START_DATE = new Date(2026, 8, 13);
+const DAY_MS = 24 * 60 * 60 * 1000;
+const AVERAGE_MONTH_DAYS = 30.44;
+const NUMBER_WORDS = [
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+  "eleven",
+  "twelve",
+];
+
+const spell = (n) => NUMBER_WORDS[n - 1] ?? String(n);
+
+const elapsedSoFar = (now = new Date()) => {
+  const days = Math.floor((now - START_DATE) / DAY_MS);
+  if (days <= 1) return "a day";
+  if (days < 14) return `${spell(days)} days`;
+  if (days < 30) return `${spell(Math.round(days / 7))} weeks`;
+
+  const months = days / AVERAGE_MONTH_DAYS;
+  const nearest = Math.round(months);
+  const unit = nearest === 1 ? "month" : "months";
+  const drift = months - nearest;
+  if (Math.abs(drift) < 0.08) return `${spell(nearest)} ${unit}`;
+  return `${drift < 0 ? "almost" : "over"} ${spell(nearest)} ${unit}`;
+};
+
 const DumbPhone = () => {
   return (
     <div className="max-w-4xl mx-auto space-y-8 p-6">
@@ -127,11 +163,11 @@ const DumbPhone = () => {
             How long this lasts
           </h2>
           <p className="text-lg leading-relaxed text-text-light">
-            It was meant to be five days. It has been almost two months now,
-            since I started on September 13, and I still haven&rsquo;t decided to
-            shift back to my smartphone. Probably until my grandma on the other
-            side of the world, who lives in WeChat these days, really
-            can&rsquo;t stand my constant unavailability and delayed replies.
+            It was meant to be five days. It has been {elapsedSoFar()} now since
+            I started on September 13, and I still haven&rsquo;t decided to shift
+            back to my smartphone. Probably until my grandma on the other side of
+            the world, who lives in WeChat these days, really can&rsquo;t stand my
+            constant unavailability and delayed replies.
           </p>
         </section>
 
