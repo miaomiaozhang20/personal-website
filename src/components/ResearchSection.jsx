@@ -159,7 +159,7 @@ const ResearchSection = () => {
     <div className="space-y-6">
       <h2 className="font-display text-2xl font-semibold text-foreground">Research</h2>
       <p className="text-lg text-text-light leading-relaxed">
-        My most recent project studies the evaluation of early-stage ventures from a problem-driven lens. I am in the process of designing a follow-up experiment following an abductive logic. In the past, I have studied incentive design, AI-augmented problem solving, and knowledge diffusion under open innovation and platform contexts.
+        My most recent project studies the evaluation of early-stage ventures from a problem-driven lens. I am in the process of designing a follow-up experiment using an abductive logic based on a past field experiment in 2025. In the past, I have studied incentive design, AI-augmented problem solving, and knowledge diffusion under open innovation and platform contexts.
       </p>
 
       <div className="space-y-8">
