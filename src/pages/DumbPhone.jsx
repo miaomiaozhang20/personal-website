@@ -31,6 +31,23 @@ const DumbPhone = () => {
           </p>
         </section>
 
+        {/* Both images sit in matching 9:16 frames; the white home screen is
+            letterboxed on white so it reads as one screen */}
+        <figure className="grid grid-cols-2 gap-4 max-w-md">
+          <div className="aspect-[9/16] flex items-center overflow-hidden rounded-xl border border-border bg-white">
+            <img
+              src={`${import.meta.env.BASE_URL}dumb-phone-home.png`}
+              alt="The Mudita Kompakt home screen: a clock, the date, and Phone, SMS, and Apps buttons"
+              className="w-full h-auto"
+            />
+          </div>
+          <img
+            src={`${import.meta.env.BASE_URL}dumb-phone-weather.jpg`}
+            alt="The Mudita Kompakt held up over a rainy brick path, showing the Boston weather"
+            className="aspect-[9/16] w-full rounded-xl object-cover"
+          />
+        </figure>
+
         <section className="space-y-3">
           <h2 className="font-display text-2xl font-semibold text-foreground">
             Sustained concentration
