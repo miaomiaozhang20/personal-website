@@ -159,7 +159,7 @@ const ResearchSection = () => {
     <div className="space-y-6">
       <h2 className="font-display text-2xl font-semibold text-foreground">Research</h2>
       <p className="text-lg text-text-light leading-relaxed">
-        My ongoing projects involve working with platforms and innovation institutes to examine customer-problem fit in early-stage entrepreneurial ventures. More specifically, I am investigating how startups can better sample from their potential customer base to improve the scalability and market success of their downstream products and solutions. In the past, I have studied incentive design, AI-augmented problem solving, and knowledge diffusion under open innovation and platform contexts.
+        My most recent project studies the evaluation of early-stage ventures from a problem-driven lens. I am in the process of designing a follow-up experiment following an abductive logic. In the past, I have studied incentive design, AI-augmented problem solving, and knowledge diffusion under open innovation and platform contexts.
       </p>
 
       <div className="space-y-8">
