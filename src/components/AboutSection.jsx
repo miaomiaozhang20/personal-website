@@ -33,7 +33,7 @@ const AboutSection = () => {
             at the HBS AI Institute.
           </p>
           <p className="text-lg text-text-light">
-            I study opportunity identification in the early stages of the innovation process, from both the ideation and the evaluation angles. I design and run field experiments in collaboration with entrepreneurial ecosystem partners. Theoretically, I am interested in the behavioral and cognitive aspects of firms from a problem-solving perspective. Empirically, I identify specific constraints in technology-enabled entrepreneurial endeavors, and test interventions that mitigate these frictions. Phenomenologically, I draw inspiration from industry practitioners at frontier AI labs and from research teams at innovation-driven institutions to study questions that matter in the digital age of AI and entrepreneurship.
+            I study opportunity identification in the early stages of the innovation process, from both the ideation and the evaluation angles. Theoretically, I am interested in the behavioral and cognitive aspects of firms from a problem-solving perspective. Empirically, I design and implement field experimental interventions to identify constraints and mitigate frictions in technology-enabled entrepreneurial endeavors. Phenomenologically, I draw inspiration from industry practitioners at frontier AI labs and from research teams at innovation-driven institutions to study questions that matter in the digital age of AI and entrepreneurship.
           </p>
           <p className="flex items-center text-lg text-foreground font-medium">
             <Mail className="w-5 h-5 mr-2 text-text-light" />
