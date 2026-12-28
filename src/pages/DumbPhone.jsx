@@ -174,8 +174,8 @@ const DumbPhone = () => {
           <p className="text-lg leading-relaxed text-text-light">
             Someone suggested a black-and-white screen and a deliberately slow
             internet (2G speeds) as the next way to hack a digital life. Worth
-            trying eventually. For now I am just indulging myself in this new
-            modality.
+            trying eventually. For now, I&rsquo;ve been constantly contemplating
+            a switchback experiment with my dumb phone&hellip;
           </p>
         </section>
       </article>
