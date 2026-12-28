@@ -313,13 +313,15 @@ const MiscellaneousSection = () => {
           Life Hacks: Mind, Attention, Practice
         </h2>
         <p className="text-lg leading-relaxed text-text-light">
-          I think one thing i realized is that there are only two category of
-          things happening in this world, one is "good" things and the other is
-          things you don't yet know how they can be "good". One can argue that
-          it's through learnings and experiences that the latter category should
-          be rephrased to be closer to "I" have the ability to make everything
-          "better" if it doesn't land its best shape at the first place. I think
-          we are too ignorant to claim objectivity.
+          There are only two kinds of things in this world: good things, and
+          things that somehow turn out good, though we never quite know how.
+          (Or maybe it&rsquo;s a firm belief that &ldquo;I&rdquo; can make
+          anything turn out &ldquo;better.&rdquo;) Or maybe, little by little,
+          we&rsquo;ve stopped deciding what is good and what is bad. We accept
+          things as they are and let ourselves feel the joy, pain, excitement
+          and distress they bring. Let go of having to define and label
+          everything, and just feel what&rsquo;s here. We only live right now,
+          at this moment in time.
         </p>
 
         {/* Stubs stacked as stickers, same shape as the boarding-pass stub on
