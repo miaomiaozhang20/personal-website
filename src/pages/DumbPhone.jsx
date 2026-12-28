@@ -31,9 +31,10 @@ const DumbPhone = () => {
           </p>
         </section>
 
-        {/* Both images sit in matching 9:16 frames; the white home screen is
-            letterboxed on white so it reads as one screen */}
-        <figure className="grid grid-cols-2 gap-4 max-w-md">
+        {/* All images sit in matching 9:16 frames (one row on desktop, 2x2 on
+            phones); the white home screen is letterboxed on white so it reads
+            as one screen, and the 3:4 tree photos are center-cropped */}
+        <figure className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-md md:max-w-none">
           <div className="aspect-[9/16] flex items-center overflow-hidden rounded-xl border border-border bg-white">
             <img
               src={`${import.meta.env.BASE_URL}dumb-phone-home.png`}
@@ -44,6 +45,16 @@ const DumbPhone = () => {
           <img
             src={`${import.meta.env.BASE_URL}dumb-phone-weather.jpg`}
             alt="The Mudita Kompakt held up over a rainy brick path, showing the Boston weather"
+            className="aspect-[9/16] w-full rounded-xl object-cover"
+          />
+          <img
+            src={`${import.meta.env.BASE_URL}dumb-phone-red-tree.jpg`}
+            alt="Looking up through a tree with bright red autumn leaves, a brick building behind it"
+            className="aspect-[9/16] w-full rounded-xl object-cover"
+          />
+          <img
+            src={`${import.meta.env.BASE_URL}dumb-phone-yellow-tree.jpg`}
+            alt="Golden autumn branches lit by low sun against a clear blue sky"
             className="aspect-[9/16] w-full rounded-xl object-cover"
           />
         </figure>
