@@ -130,29 +130,7 @@ const MiscellaneousSection = () => {
           priced instead is preference: provenance and presence. Craftsmanship,
           teaching, care &mdash; the cases where human involvement is the value.
         </>,
-        <>
-          <a
-            href="https://www.nber.org/papers/w34910"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-secondary hover:underline"
-          >
-            Knowledge collapse
-          </a>{" "}
-          (Acemoglu, Kong and Ozdaglar) leans on that same high-elasticity
-          assumption from the other side: private learning and AI precision
-          &tau;&#x2090; simply add up, so sharper AI always dulls the incentive
-          to learn. Effort stops, and the thin public signal it leaks &mdash;
-          the only thing feeding the shared stock X &mdash; stops with it,
-          leaving excellent personal advice resting on a commons nobody
-          replenishes. Together these make me predict a finer segmentation of
-          the market, down toward dyads of one provider and one client, which is
-          de-platformization of production. But trust has to re-platformize
-          somewhere, so I would expect intermediaries to intensify instead:
-          provenance certifiers, verify-you-are-human businesses,
-          meta-evaluations of the evaluators. That last one sits close to what I
-          already study.
-        </>,
+        "My hunch, increasingly, is a finer and finer segmentation of the market, down toward dyads of one provider and one client, which is de-platformization of production. Intermediaries, on the other hand, may intensify instead: provenance certifiers, verify-you-are-human businesses, meta-evaluations of the evaluators. That last one sits close to what I already study.",
       ],
     },
     {
