@@ -121,8 +121,7 @@ const MiscellaneousSection = () => {
           only live question is cost per unit. Evaluation and verification may
           be the opposite case: if judging an output well takes context the
           model does not have, the two are complements, &sigma; sits near zero,
-          and sharper AI raises the return to human evaluation rather than
-          erasing it.
+          and sharper AI raises the return to human evaluation.
         </>,
         <>
           All of that is still capability. Separately, I suspect the capability
