@@ -99,15 +99,7 @@ const MiscellaneousSection = () => {
       tagline:
         "When intelligence turns ambient, what gets priced is provenance and presence",
       paragraphs: [
-        "Most models of AI and work run on capability-based advantage: which side performs the task better. What tends to go underexamined there is the elasticity of substitution \u03c3 (how readily one input swaps in for another).",
-        <>
-          All of that is still capability. Separately, I suspect the capability
-          framing itself stops binding once general intelligence becomes
-          abundant and ambient, essentially an unpriced externality. What gets
-          priced instead is preference: provenance and presence. Craftsmanship,
-          teaching, care &mdash; the cases where human involvement is the value.
-        </>,
-        "My hunch, increasingly, is a finer and finer segmentation of the market, down toward dyads of one provider and one client, which is de-platformization of production. Intermediaries, on the other hand, may intensify instead: provenance certifiers, verify-you-are-human businesses, meta-evaluations of the evaluators. That last one sits close to what I already study.",
+        "Most models of AI and work run on capability-based advantage: which side performs the task better. What tends to go underexamined there is the hypothetical large value for the elasticity of substitution \u03c3 (how readily one input swaps in for another). All of that is still capability. Separately, I suspect the capability framing itself stops binding once general intelligence becomes abundant and ambient, essentially an unpriced externality. What gets priced instead is preference: provenance and presence. Craftsmanship, teaching, care \u2014 the cases where human involvement is the value. My hunch, increasingly, is a finer and finer segmentation of the market, down toward dyads of one provider and one client, which is de-platformization of production. Intermediaries, on the other hand, may intensify instead: provenance certifiers, verify-you-are-human businesses, meta-evaluations of the evaluators. That last one sits close to what I already study.",
       ],
     },
     {
