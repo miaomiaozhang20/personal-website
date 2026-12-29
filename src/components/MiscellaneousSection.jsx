@@ -95,6 +95,57 @@ const MiscellaneousSection = () => {
 
   const ideaSwarms = [
     {
+      title: "AI and Meta-Evals",
+      tagline:
+        "When intelligence turns ambient, what gets priced is provenance and presence",
+      paragraphs: [
+        <>
+          Most models of AI and work run on capability-based advantage: which
+          side performs the task better.{" "}
+          <a
+            href="https://arxiv.org/abs/2611.05417"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-secondary hover:underline"
+          >
+            Organizing Intelligence
+          </a>{" "}
+          (Imas, Koh and Legg) is a careful version of that logic &mdash; teams
+          of complementary humans (&ldquo;mosaic intelligence&rdquo;) can
+          out-produce a more capable AI until coordination &#x233;* (how much an
+          extra colleague adds rather than costs) improves enough to break the
+          Coasean ceiling on firm size. My hunch is that this stops binding once
+          general intelligence becomes abundant and ambient, essentially an
+          unpriced externality. What gets priced instead is preference:
+          provenance and presence. Craftsmanship, teaching, care &mdash; the
+          cases where human involvement is the value rather than the method.
+        </>,
+        <>
+          <a
+            href="https://www.nber.org/papers/w34910"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-secondary hover:underline"
+          >
+            Knowledge collapse
+          </a>{" "}
+          (Acemoglu, Kong and Ozdaglar) is the other half. Private learning
+          leaks a thin public signal, and that leak is the only thing feeding
+          the shared stock X; let AI precision &tau;&#x2090; rise far enough and
+          effort stops, leaving excellent personal advice resting on a commons
+          nobody replenishes. Together they make me predict a finer segmentation
+          of the market, down toward dyads of one provider and one client, which
+          is de-platformization of production. But trust has to re-platformize
+          somewhere, so I would expect intermediaries to intensify instead:
+          provenance certifiers, verify-you-are-human businesses,
+          meta-evaluations of the evaluators. That last one sits close to what I
+          already study.
+        </>,
+      ],
+      note:
+        "Still a swarm. The parameter I would want to measure first is how much of what a dyad learns ever flows back to a common pool \u2014 and whether that is a technology constraint or a design choice.",
+    },
+    {
       title: "Marketing of Science",
       tagline: "There is a Science of Science, but the marketing of it might just be as important!",
       paragraphs: [
