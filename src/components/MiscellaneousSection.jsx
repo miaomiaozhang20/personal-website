@@ -114,11 +114,23 @@ const MiscellaneousSection = () => {
           of complementary humans (&ldquo;mosaic intelligence&rdquo;) can
           out-produce a more capable AI until coordination &#x233;* (how much an
           extra colleague adds rather than costs) improves enough to break the
-          Coasean ceiling on firm size. My hunch is that this stops binding once
-          general intelligence becomes abundant and ambient, essentially an
-          unpriced externality. What gets priced instead is preference:
-          provenance and presence. Craftsmanship, teaching, care &mdash; the
-          cases where human involvement is the value rather than the method.
+          Coasean ceiling on firm size. What tends to go unexamined there is the
+          elasticity of substitution &sigma; (how readily one input swaps in for
+          another). Much of this work quietly sets it high, treating human and
+          machine as near-perfect substitutes once capability is matched, so the
+          only live question is cost per unit. Evaluation and verification may
+          be the opposite case: if judging an output well takes context the
+          model does not have, the two are complements, &sigma; sits near zero,
+          and sharper AI raises the return to human evaluation rather than
+          erasing it.
+        </>,
+        <>
+          All of that is still capability. Separately, I suspect the capability
+          framing itself stops binding once general intelligence becomes
+          abundant and ambient, essentially an unpriced externality. What gets
+          priced instead is preference: provenance and presence. Craftsmanship,
+          teaching, care &mdash; the cases where human involvement is the value
+          rather than the method.
         </>,
         <>
           <a
@@ -129,21 +141,21 @@ const MiscellaneousSection = () => {
           >
             Knowledge collapse
           </a>{" "}
-          (Acemoglu, Kong and Ozdaglar) is the other half. Private learning
-          leaks a thin public signal, and that leak is the only thing feeding
-          the shared stock X; let AI precision &tau;&#x2090; rise far enough and
-          effort stops, leaving excellent personal advice resting on a commons
-          nobody replenishes. Together they make me predict a finer segmentation
-          of the market, down toward dyads of one provider and one client, which
-          is de-platformization of production. But trust has to re-platformize
+          (Acemoglu, Kong and Ozdaglar) leans on that same high-elasticity
+          assumption from the other side: private learning and AI precision
+          &tau;&#x2090; simply add up, so sharper AI always dulls the incentive
+          to learn. Effort stops, and the thin public signal it leaks &mdash;
+          the only thing feeding the shared stock X &mdash; stops with it,
+          leaving excellent personal advice resting on a commons nobody
+          replenishes. Together these make me predict a finer segmentation of
+          the market, down toward dyads of one provider and one client, which is
+          de-platformization of production. But trust has to re-platformize
           somewhere, so I would expect intermediaries to intensify instead:
           provenance certifiers, verify-you-are-human businesses,
           meta-evaluations of the evaluators. That last one sits close to what I
           already study.
         </>,
       ],
-      note:
-        "Still a swarm. The parameter I would want to measure first is how much of what a dyad learns ever flows back to a common pool \u2014 and whether that is a technology constraint or a design choice.",
     },
     {
       title: "Marketing of Science",
