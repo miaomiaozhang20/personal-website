@@ -129,8 +129,7 @@ const MiscellaneousSection = () => {
           framing itself stops binding once general intelligence becomes
           abundant and ambient, essentially an unpriced externality. What gets
           priced instead is preference: provenance and presence. Craftsmanship,
-          teaching, care &mdash; the cases where human involvement is the value
-          rather than the method.
+          teaching, care &mdash; the cases where human involvement is the value.
         </>,
         <>
           <a
