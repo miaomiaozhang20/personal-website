@@ -99,7 +99,7 @@ const MiscellaneousSection = () => {
       tagline:
         "When intelligence turns ambient, what gets priced is provenance and presence",
       paragraphs: [
-        "Most models of AI and work run on capability-based advantage: which side performs the task better. What tends to go underexamined there is the elasticity of substitution \u03c3 (how readily one input swaps in for another). Much of this work quietly sets it high, treating human and machine as near-perfect substitutes once capability is matched, so the only live question is cost per unit. Evaluation and verification may be the opposite case: if judging an output well takes context the model does not have, the two are complements, \u03c3 sits near zero, and sharper AI raises the return to human evaluation.",
+        "Most models of AI and work run on capability-based advantage: which side performs the task better. What tends to go underexamined there is the elasticity of substitution \u03c3 (how readily one input swaps in for another).",
         <>
           All of that is still capability. Separately, I suspect the capability
           framing itself stops binding once general intelligence becomes
