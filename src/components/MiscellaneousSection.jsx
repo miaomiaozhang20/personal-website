@@ -99,30 +99,7 @@ const MiscellaneousSection = () => {
       tagline:
         "When intelligence turns ambient, what gets priced is provenance and presence",
       paragraphs: [
-        <>
-          Most models of AI and work run on capability-based advantage: which
-          side performs the task better.{" "}
-          <a
-            href="https://arxiv.org/abs/2611.05417"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-secondary hover:underline"
-          >
-            Organizing Intelligence
-          </a>{" "}
-          (Imas, Koh and Legg) is a careful version of that logic &mdash; teams
-          of complementary humans (&ldquo;mosaic intelligence&rdquo;) can
-          out-produce a more capable AI until coordination &#x233;* (how much an
-          extra colleague adds rather than costs) improves enough to break the
-          Coasean ceiling on firm size. What tends to go unexamined there is the
-          elasticity of substitution &sigma; (how readily one input swaps in for
-          another). Much of this work quietly sets it high, treating human and
-          machine as near-perfect substitutes once capability is matched, so the
-          only live question is cost per unit. Evaluation and verification may
-          be the opposite case: if judging an output well takes context the
-          model does not have, the two are complements, &sigma; sits near zero,
-          and sharper AI raises the return to human evaluation.
-        </>,
+        "Most models of AI and work run on capability-based advantage: which side performs the task better. What tends to go underexamined there is the elasticity of substitution \u03c3 (how readily one input swaps in for another). Much of this work quietly sets it high, treating human and machine as near-perfect substitutes once capability is matched, so the only live question is cost per unit. Evaluation and verification may be the opposite case: if judging an output well takes context the model does not have, the two are complements, \u03c3 sits near zero, and sharper AI raises the return to human evaluation.",
         <>
           All of that is still capability. Separately, I suspect the capability
           framing itself stops binding once general intelligence becomes
